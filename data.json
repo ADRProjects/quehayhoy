@@ -1,9 +1,9 @@
 {
-  "actualizado": "03 de December, 02:00 PM",
+  "actualizado": "04 de December, 06:08 AM",
   "zonas": [
     {
       "nombre": "La Habana",
-      "ofertas": 30,
+      "ofertas": 31,
       "monedas": [
         {
           "nombre": "USD (Billete)",
@@ -22,9 +22,9 @@
         {
           "nombre": "Euro",
           "icono": "💶",
-          "compra": 898,
-          "venta": 904,
-          "promedio": 900
+          "compra": 848,
+          "venta": 854,
+          "promedio": 850
         }
       ]
     },
