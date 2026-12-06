@@ -1,5 +1,5 @@
 {
-  "actualizado": "06 de December, 08:58 AM",
+  "actualizado": "06 de December, 05:39 PM",
   "zonas": [
     {
       "nombre": "La Habana",
@@ -15,9 +15,9 @@
         {
           "nombre": "MLC (Transferencia)",
           "icono": "💳",
-          "compra": 510,
-          "venta": 514,
-          "promedio": 512
+          "compra": 516,
+          "venta": 520,
+          "promedio": 518
         },
         {
           "nombre": "Euro",
@@ -42,9 +42,9 @@
         {
           "nombre": "MLC (Transferencia)",
           "icono": "💳",
-          "compra": 510,
-          "venta": 514,
-          "promedio": 511
+          "compra": 516,
+          "venta": 520,
+          "promedio": 517
         }
       ]
     },
@@ -62,9 +62,9 @@
         {
           "nombre": "MLC (Transferencia)",
           "icono": "💳",
-          "compra": 509,
-          "venta": 513,
-          "promedio": 510
+          "compra": 515,
+          "venta": 519,
+          "promedio": 516
         }
       ]
     }
