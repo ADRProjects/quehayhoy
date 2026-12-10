@@ -1,9 +1,9 @@
 {
-  "actualizado": "09 de December, 01:43 PM",
+  "actualizado": "10 de December, 03:25 AM",
   "zonas": [
     {
       "nombre": "La Habana",
-      "ofertas": 23,
+      "ofertas": 24,
       "monedas": [
         {
           "nombre": "USD (Billete)",
@@ -22,15 +22,15 @@
         {
           "nombre": "Euro",
           "icono": "💶",
-          "compra": 898,
-          "venta": 904,
-          "promedio": 900
+          "compra": 848,
+          "venta": 854,
+          "promedio": 850
         }
       ]
     },
     {
       "nombre": "Centro (Villa Clara, Sancti Spíritus, Cienfuegos)",
-      "ofertas": 11,
+      "ofertas": 12,
       "monedas": [
         {
           "nombre": "USD (Billete)",
@@ -50,7 +50,7 @@
     },
     {
       "nombre": "Oriente (Santiago, Holguín, Granma)",
-      "ofertas": 7,
+      "ofertas": 8,
       "monedas": [
         {
           "nombre": "USD (Billete)",
