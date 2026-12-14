@@ -1,23 +1,23 @@
 {
-  "actualizado": "13 de December, 11:41 AM",
+  "actualizado": "14 de December, 02:10 AM",
   "zonas": [
     {
       "nombre": "La Habana",
-      "ofertas": 25,
+      "ofertas": 27,
       "monedas": [
         {
           "nombre": "USD (Billete)",
           "icono": "💵",
-          "compra": 780,
-          "venta": 785,
-          "promedio": 782
+          "compra": 760,
+          "venta": 765,
+          "promedio": 762
         },
         {
           "nombre": "MLC (Transferencia)",
           "icono": "💳",
-          "compra": 511,
-          "venta": 515,
-          "promedio": 513
+          "compra": 514,
+          "venta": 518,
+          "promedio": 516
         },
         {
           "nombre": "Euro",
@@ -30,41 +30,41 @@
     },
     {
       "nombre": "Centro (Villa Clara, Sancti Spíritus, Cienfuegos)",
-      "ofertas": 12,
+      "ofertas": 13,
       "monedas": [
         {
           "nombre": "USD (Billete)",
           "icono": "💵",
-          "compra": 779,
-          "venta": 784,
-          "promedio": 781
+          "compra": 759,
+          "venta": 764,
+          "promedio": 761
         },
         {
           "nombre": "MLC (Transferencia)",
           "icono": "💳",
-          "compra": 511,
-          "venta": 515,
-          "promedio": 512
+          "compra": 514,
+          "venta": 518,
+          "promedio": 515
         }
       ]
     },
     {
       "nombre": "Oriente (Santiago, Holguín, Granma)",
-      "ofertas": 8,
+      "ofertas": 9,
       "monedas": [
         {
           "nombre": "USD (Billete)",
           "icono": "💵",
-          "compra": 777,
-          "venta": 782,
-          "promedio": 779
+          "compra": 757,
+          "venta": 762,
+          "promedio": 759
         },
         {
           "nombre": "MLC (Transferencia)",
           "icono": "💳",
-          "compra": 510,
-          "venta": 514,
-          "promedio": 511
+          "compra": 513,
+          "venta": 517,
+          "promedio": 514
         }
       ]
     }
