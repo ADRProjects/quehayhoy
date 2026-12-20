@@ -1,56 +1,9 @@
 {
-  "actualizado": "19 de December, 08:34 PM",
+  "actualizado": "20 de December, 03:44 AM",
   "zonas": [
     {
       "nombre": "La Habana",
-      "ofertas": 27,
-      "monedas": [
-        {
-          "nombre": "USD (Billete)",
-          "icono": "💵",
-          "compra": 768,
-          "venta": 773,
-          "promedio": 770
-        },
-        {
-          "nombre": "MLC (Transferencia)",
-          "icono": "💳",
-          "compra": 513,
-          "venta": 517,
-          "promedio": 515
-        },
-        {
-          "nombre": "Euro",
-          "icono": "💶",
-          "compra": 898,
-          "venta": 904,
-          "promedio": 900
-        }
-      ]
-    },
-    {
-      "nombre": "Centro (Villa Clara, Sancti Spíritus, Cienfuegos)",
-      "ofertas": 13,
-      "monedas": [
-        {
-          "nombre": "USD (Billete)",
-          "icono": "💵",
-          "compra": 767,
-          "venta": 772,
-          "promedio": 769
-        },
-        {
-          "nombre": "MLC (Transferencia)",
-          "icono": "💳",
-          "compra": 513,
-          "venta": 517,
-          "promedio": 514
-        }
-      ]
-    },
-    {
-      "nombre": "Oriente (Santiago, Holguín, Granma)",
-      "ofertas": 9,
+      "ofertas": 26,
       "monedas": [
         {
           "nombre": "USD (Billete)",
@@ -62,9 +15,56 @@
         {
           "nombre": "MLC (Transferencia)",
           "icono": "💳",
-          "compra": 512,
-          "venta": 516,
-          "promedio": 513
+          "compra": 508,
+          "venta": 512,
+          "promedio": 510
+        },
+        {
+          "nombre": "Euro",
+          "icono": "💶",
+          "compra": 868,
+          "venta": 874,
+          "promedio": 870
+        }
+      ]
+    },
+    {
+      "nombre": "Centro (Villa Clara, Sancti Spíritus, Cienfuegos)",
+      "ofertas": 13,
+      "monedas": [
+        {
+          "nombre": "USD (Billete)",
+          "icono": "💵",
+          "compra": 764,
+          "venta": 769,
+          "promedio": 766
+        },
+        {
+          "nombre": "MLC (Transferencia)",
+          "icono": "💳",
+          "compra": 508,
+          "venta": 512,
+          "promedio": 509
+        }
+      ]
+    },
+    {
+      "nombre": "Oriente (Santiago, Holguín, Granma)",
+      "ofertas": 8,
+      "monedas": [
+        {
+          "nombre": "USD (Billete)",
+          "icono": "💵",
+          "compra": 762,
+          "venta": 767,
+          "promedio": 764
+        },
+        {
+          "nombre": "MLC (Transferencia)",
+          "icono": "💳",
+          "compra": 507,
+          "venta": 511,
+          "promedio": 508
         }
       ]
     }
