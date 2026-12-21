@@ -1,70 +1,70 @@
 {
-  "actualizado": "21 de December, 10:34 AM",
+  "actualizado": "21 de December, 06:52 PM",
   "zonas": [
     {
       "nombre": "La Habana",
-      "ofertas": 26,
+      "ofertas": 33,
       "monedas": [
         {
           "nombre": "USD (Billete)",
           "icono": "💵",
-          "compra": 764,
-          "venta": 769,
-          "promedio": 766
+          "compra": 756,
+          "venta": 761,
+          "promedio": 758
         },
         {
           "nombre": "MLC (Transferencia)",
           "icono": "💳",
-          "compra": 513,
-          "venta": 517,
-          "promedio": 515
+          "compra": 510,
+          "venta": 514,
+          "promedio": 512
         },
         {
           "nombre": "Euro",
           "icono": "💶",
-          "compra": 868,
-          "venta": 874,
-          "promedio": 870
+          "compra": 930,
+          "venta": 936,
+          "promedio": 932
         }
       ]
     },
     {
       "nombre": "Centro (Villa Clara, Sancti Spíritus, Cienfuegos)",
-      "ofertas": 13,
+      "ofertas": 16,
       "monedas": [
         {
           "nombre": "USD (Billete)",
           "icono": "💵",
-          "compra": 763,
-          "venta": 768,
-          "promedio": 765
+          "compra": 755,
+          "venta": 760,
+          "promedio": 757
         },
         {
           "nombre": "MLC (Transferencia)",
           "icono": "💳",
-          "compra": 513,
-          "venta": 517,
-          "promedio": 514
+          "compra": 510,
+          "venta": 514,
+          "promedio": 511
         }
       ]
     },
     {
       "nombre": "Oriente (Santiago, Holguín, Granma)",
-      "ofertas": 8,
+      "ofertas": 11,
       "monedas": [
         {
           "nombre": "USD (Billete)",
           "icono": "💵",
-          "compra": 761,
-          "venta": 766,
-          "promedio": 763
+          "compra": 753,
+          "venta": 758,
+          "promedio": 755
         },
         {
           "nombre": "MLC (Transferencia)",
           "icono": "💳",
-          "compra": 512,
-          "venta": 516,
-          "promedio": 513
+          "compra": 509,
+          "venta": 513,
+          "promedio": 510
         }
       ]
     }
