@@ -1,9 +1,9 @@
 {
-  "actualizado": "22 de December, 01:56 AM",
+  "actualizado": "22 de December, 09:47 AM",
   "zonas": [
     {
       "nombre": "La Habana",
-      "ofertas": 33,
+      "ofertas": 32,
       "monedas": [
         {
           "nombre": "USD (Billete)",
@@ -50,7 +50,7 @@
     },
     {
       "nombre": "Oriente (Santiago, Holguín, Granma)",
-      "ofertas": 11,
+      "ofertas": 10,
       "monedas": [
         {
           "nombre": "USD (Billete)",
