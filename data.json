@@ -1,9 +1,9 @@
 {
-  "actualizado": "22 de December, 04:16 PM",
+  "actualizado": "22 de December, 09:59 PM",
   "zonas": [
     {
       "nombre": "La Habana",
-      "ofertas": 32,
+      "ofertas": 31,
       "monedas": [
         {
           "nombre": "USD (Billete)",
@@ -15,9 +15,9 @@
         {
           "nombre": "MLC (Transferencia)",
           "icono": "💳",
-          "compra": 510,
-          "venta": 514,
-          "promedio": 512
+          "compra": 511,
+          "venta": 515,
+          "promedio": 513
         },
         {
           "nombre": "Euro",
@@ -30,7 +30,7 @@
     },
     {
       "nombre": "Centro (Villa Clara, Sancti Spíritus, Cienfuegos)",
-      "ofertas": 16,
+      "ofertas": 15,
       "monedas": [
         {
           "nombre": "USD (Billete)",
@@ -42,9 +42,9 @@
         {
           "nombre": "MLC (Transferencia)",
           "icono": "💳",
-          "compra": 510,
-          "venta": 514,
-          "promedio": 511
+          "compra": 511,
+          "venta": 515,
+          "promedio": 512
         }
       ]
     },
@@ -62,9 +62,9 @@
         {
           "nombre": "MLC (Transferencia)",
           "icono": "💳",
-          "compra": 509,
-          "venta": 513,
-          "promedio": 510
+          "compra": 510,
+          "venta": 514,
+          "promedio": 511
         }
       ]
     }
