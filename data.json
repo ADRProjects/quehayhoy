@@ -1,9 +1,9 @@
 {
-  "actualizado": "25 de December, 07:45 PM",
+  "actualizado": "26 de December, 01:03 AM",
   "zonas": [
     {
       "nombre": "La Habana",
-      "ofertas": 32,
+      "ofertas": 30,
       "monedas": [
         {
           "nombre": "USD (Billete)",
@@ -30,7 +30,7 @@
     },
     {
       "nombre": "Centro (Villa Clara, Sancti Spíritus, Cienfuegos)",
-      "ofertas": 16,
+      "ofertas": 15,
       "monedas": [
         {
           "nombre": "USD (Billete)",
